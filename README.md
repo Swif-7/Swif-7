@@ -1,10 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="MindShell — Code anything. Early Alpha." src="assets/banner-light.svg" width="100%">
+  <img alt="MindShell — an open-source graphical Agent workbench that connects freely to mainstream LLM APIs, giving long, heavy coding tasks a fully visible execution environment. Source Alpha." src="assets/banner-light.svg" width="100%">
 </picture>
-
-**An open-source graphical Agent workbench that connects freely to mainstream LLM APIs, giving long,
-heavy coding tasks a fully visible execution environment.**
 
 ![Source Alpha](https://img.shields.io/badge/status-Source_Alpha-E94E2B?style=flat-square&labelColor=10100E) ![TypeScript](https://img.shields.io/badge/built_with-TypeScript-6F42E8?style=flat-square&labelColor=10100E) ![Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-3C3B34?style=flat-square&labelColor=10100E)
 
