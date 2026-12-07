@@ -1,41 +1,27 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="MindShell — an open-source graphical Agent workbench that connects freely to mainstream LLM APIs, giving long, heavy coding tasks a fully visible execution environment. Source Alpha." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" type="image/svg+xml">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" type="image/svg+xml">
+  <img alt="Gemstone777 (swif-7) — Code anything. Photography, graphic design, motion and small browser tools." src="assets/banner-light.svg" width="1280" height="480">
 </picture>
 
-![Source Alpha](https://img.shields.io/badge/status-Source_Alpha-E94E2B?style=flat-square&labelColor=10100E) ![TypeScript](https://img.shields.io/badge/built_with-TypeScript-6F42E8?style=flat-square&labelColor=10100E) ![Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-3C3B34?style=flat-square&labelColor=10100E)
+### Making visuals. Building tools.
 
-### Designed for real programming work
+Photography, graphic design and motion come first. Code is how I turn ideas into web experiments and small, useful things.
 
-Not just a chat window — an Agent console you can see and control.
+摄影、平面与动态为主；也折腾网页，把日常创作里的小需求做成顺手的工具。
 
-`01` **A graphical Agent workbench** — windows, tasks, steps, permissions, and processes on one
-screen. Not a shell around a command line, but a console designed for long-term use.
+### Small tools, made to be used.
 
-`02` **It writes, edits, and verifies** — every structured edit is bound to freshly read file state.
-Before commit it checks again; if the file changed, the edit stops instead of overwriting it.
+**[Luxel →](https://swif-7.github.io/Luxel-design-studio/)** · `OPEN SOURCE`  
+A browser-based design toolbox: flow shaders, color systems, image compression, screenshot mockups and animated charts.  
+[Open Luxel](https://swif-7.github.io/Luxel-design-studio/) · [Source](https://github.com/Swif-7/Luxel-design-studio)
 
-`03` **Permissions are not decoration** — R0–R4 risk tiers, a kernel-level Hardline, three approval
-modes. Pro mode means fewer prompts, not fewer boundaries.
+**COVE** · `SOURCE RELEASE PLANNED`  
+Share messages and files between phones, tablets and computers over your local network. One computer hosts everything; content stays on your network instead of travelling over the internet.
 
-`04` **Every step has a fact behind it** — the Event Log is the single source of truth. A refresh
-restores from facts, not from the wording of an answer.
-
-`06` **Architected for long tasks** — Task Lease, Checkpoints, Runtime Session rebuild, and Context
-Compaction. Recovery reconciles current state before continuing on a fresh session and lease.
-
-### Source Alpha
-
-Distributed as source on GitHub. No invitation, no application, no allowlist — if you found it and
-want to take part, you can.
-
-It is not a Beta. This round is source-only and limited to Apple Silicon Macs. Broad model
-compatibility is not certified, the full long-task public test is still gated, and long-term memory,
-an in-house Loop, and the plugin ecosystem remain later work.
-
-The most useful thing you can send me right now is a bug report from a real long task: the Window ID,
-what you expected, and what happened.
+**[NookClock →](https://github.com/Swif-7/NookClock-Minimalist-Android-Desk-Clock)** · `OPEN SOURCE`  
+Give an old Android phone a second life as a landscape desk clock. Minimal presets, custom backgrounds and adjustable layouts — offline, under 1 MB, with no ads or tracking.
 
 ---
 
-[**Source**](https://github.com/Swif-7/MindShell) · [**Website**](https://swif-7.github.io/mindshell-site/) · [**Mindshell@126.com**](mailto:Mindshell@126.com)
+[More repositories](https://github.com/Swif-7?tab=repositories)
