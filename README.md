@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" type="image/svg+xml">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" type="image/svg+xml">
-  <img alt="Gemstone777 (swif-7) — Code anything. Photography, graphic design, motion and small browser tools." src="assets/banner-light.svg" width="1280" height="380">
-</picture>
+<img alt="Gemstone777 (swif-7) — Code anything. Photography, graphic design, motion and small browser tools." src="assets/banner.svg" width="1280" height="380">
 
 ### Making visuals. Building tools.
 
